@@ -1,0 +1,666 @@
+{
+ "instance_id": "Hubbard/square_36_P_12_4",
+ "state": "/out/score_final_s1/state.msgpack",
+ "sampler": "hop 0.75 + site exchange 0.25, 64 chains",
+ "energy_total": -42.651576445218595,
+ "sigma_total": 0.0010059584849286022,
+ "energy_per_site": -1.1847660123671833,
+ "sigma_per_site": 2.7943291248016728e-05,
+ "variance_total": 0.13068801183870132,
+ "v_score": 0.0009117748602345227,
+ "einf": 16.0,
+ "dof": 24,
+ "status": "warn",
+ "gates": [
+  {
+   "name": "chains",
+   "status": "pass",
+   "detail": "M = 64"
+  },
+  {
+   "name": "rhat",
+   "status": "pass",
+   "detail": "max split R-hat (bulk/folded, e_loc and log|psi|) = 1.0007"
+  },
+  {
+   "name": "ess",
+   "status": "pass",
+   "detail": "ESS bulk 128419, tail 125919, IAT 1.01"
+  },
+  {
+   "name": "sigma_agreement",
+   "status": "pass",
+   "detail": "sigma max/min over (IAT, blocking, chain means) = 1.08"
+  },
+  {
+   "name": "thermalisation",
+   "status": "pass",
+   "detail": "Geweke z -1.44, halves z -1.18, MSER cut 1.2% (z -1.10)"
+  },
+  {
+   "name": "tails",
+   "status": "warn",
+   "detail": "Hill tail index 2.55 (sqrt-n 2.72, 0.1% 2.55)"
+  },
+  {
+   "name": "acceptance",
+   "status": "pass",
+   "detail": "mean 0.9995, chain min 0.9990, last/first 1.00, frozen chains 0"
+  },
+  {
+   "name": "modes",
+   "status": "pass",
+   "detail": "high-log|psi| chains 0.000 at +0.00, weight 0"
+  }
+ ],
+ "values": {
+  "e_rhat": 1.0001260002327526,
+  "e_rhat_bulk": 0.9999070427158248,
+  "e_rhat_folded": 1.0001260002327526,
+  "logabs_rhat": 1.0006512654497826,
+  "logabs_rhat_bulk": 1.0006512654497826,
+  "logabs_rhat_folded": 1.0001968872914706,
+  "ess_bulk": 128418.55054678822,
+  "ess_tail": 125918.61207283694,
+  "ess_raw": 129665.734159762,
+  "iat": 1.0108453158373,
+  "tau_netket": 0.005422657918650042,
+  "sigma": 0.0010059584849286022,
+  "sigma_iat": 0.0010039342340276843,
+  "sigma_blocking": 0.0010059584849286022,
+  "sigma_chain_means": 0.0009289287608167752,
+  "sigma_ratio_max_min": 1.0829231770626817,
+  "blocking_out_of_levels": false,
+  "geweke_z": -1.441031621146787,
+  "halves_z": -1.178762567989864,
+  "mser_cut_fraction": 0.012224938875305624,
+  "mser_cut_steps": 25,
+  "mser_cut_z": -1.0964757652299375,
+  "alpha": 2.5500383848569173,
+  "alpha_sqrt_n": 2.7242411270450346,
+  "alpha_0p1pct": 2.5500383848569173,
+  "trim_1e-4_shift_iid_sigma": -0.24458090227416052,
+  "acceptance_mean": 0.9995040893554688,
+  "acceptance_chain_min": 0.9990234375,
+  "acceptance_last_over_first": 1.0019875852368285,
+  "chains_frozen_last_quarter": 0,
+  "high_chain_fraction": 0.0,
+  "high_chain_delta_logabs": 0.0,
+  "mode_weight": 0.0,
+  "logabs_chain_median_spread": 0.21641050683856555
+ },
+ "n_chains": 64,
+ "n_steps": 2048,
+ "n_samples": 131072,
+ "imag_max": 2.7451158253338507e-14,
+ "wall_s": 6089.425193401,
+ "device": "cuda:0",
+ "netket": "3.22.4",
+ "jax": "0.8.3",
+ "host": "modal",
+ "seed": 1,
+ "n_burn": 256,
+ "record": {
+  "energy_total": -42.6024,
+  "sigma_total": 0.0036,
+  "energy_per_site": -1.1834,
+  "method": "VAFQMC",
+  "bound_type": "variational",
+  "reference": "Levy, Morales & Zhang, Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions, Phys. Rev. Research 6, 013237 (2024), arXiv:2308.08594"
+ },
+ "margin_per_site": 0.0013660123671831077,
+ "z_vs_record": 13.15614290285842,
+ "beats_qmbl_bar": true,
+ "beats_project_bar": true,
+ "qmbl_record": {
+  "energy_per_site": -1.18525,
+  "bound_type": "projected",
+  "method": "CP-AFQMC"
+ },
+ "below_references": [
+  {
+   "energy_per_site": -1.18444,
+   "bound_type": "projected",
+   "method": "CP-AFQMC"
+  }
+ ],
+ "plausibility": "below a non-variational reference: second measurement with another sampler and local-energy implementation required",
+ "state_hash": "9437013a343bdf40",
+ "stop": "budget",
+ "kernel_checks": [
+  {
+   "n": 32,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "max_rel": 3.3457717027020076e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 0"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6724563430187634e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 1"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.9721522630525295e-31,
+   "max_rel": 4.639213737604967e-33,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 2"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6709463905312478e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 3"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.9721522630525295e-31,
+   "max_rel": 4.617891394367795e-33,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 4"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6712698987823943e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 5"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.666412938358846e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 6"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6746178737797304e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 7"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6645565469317863e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 8"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6726370939786625e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 9"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6990917798671548e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 10"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6883166499189132e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 11"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6566488712515698e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 12"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6753494460024188e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 13"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.645400002462991e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 14"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.685398698253763e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 15"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6787908778561924e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 16"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6682177781704043e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 17"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 18"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.662001709853962e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 19"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6382795776672476e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 20"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6778522705206797e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 21"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6813838470868893e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 22"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6316109697351226e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 23"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6733005560957063e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 24"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.9721522630525295e-31,
+   "max_rel": 4.652379254111542e-33,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 25"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6652649043597022e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 26"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "max_rel": 3.3388731074772253e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 27"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.655995137629261e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 28"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6791891249642431e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 29"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.9721522630525295e-31,
+   "max_rel": 4.612983994803912e-33,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 30"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6692222095078846e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 31"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "max_rel": 3.379150328208843e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 32"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.9721522630525295e-31,
+   "max_rel": 4.6498966717421396e-33,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 33"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6898081810889554e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 34"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6681915873606546e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 35"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.944304526105059e-31,
+   "max_rel": 9.122105555921877e-33,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 36"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 0.0,
+   "max_rel": 0.0,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 37"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "max_rel": 3.350345938710553e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 38"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6676551986129403e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 39"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6737808559532739e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 40"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6630937787422326e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 41"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6624539639052616e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 42"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 3.944304526105059e-31,
+   "max_rel": 9.285630047678058e-33,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 43"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.65977294154839e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 44"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6777526230641193e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 45"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6428161483389844e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 46"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6790780984173915e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 47"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6786623888520843e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 48"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6664994104970163e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 49"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6637221847520114e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 50"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6403831834292394e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 51"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6682022563700272e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 52"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6998328725253207e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 53"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6833855241355756e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 54"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6639055261645609e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 55"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6713627232865184e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 56"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.663101717684283e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 57"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6736405072053205e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 58"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "max_rel": 3.324401040426016e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 59"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "max_rel": 3.2986679472100964e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 60"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.686656392079265e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 61"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.6766641229096167e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 62"
+  },
+  {
+   "n": 4,
+   "max_abs_diff": 7.105427357601002e-15,
+   "max_rel": 1.667527098178739e-16,
+   "rtol": 1e-07,
+   "pass": true,
+   "when": "block 63"
+  }
+ ],
+ "repeat_check": {
+  "n": 3808,
+  "max_diff": 0.0,
+  "tol": 1e-08,
+  "pass": true
+ },
+ "local_energy": "netket generic, cross-checked",
+ "variant": "first",
+ "budget_samples": 131072,
+ "sigma_target_per_site": null,
+ "qualified": true,
+ "__METRIC__": -1.1847660123671833,
+ "scorer": "qrec_verify.score v1.12",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "state_spec": "/out/score_final_s1/state.py:build_model",
+ "state_framework": "flax",
+ "isolation": {
+  "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it",
+  "transport": "jax.export (StableHLO), fixed batch 512",
+  "variables_from": "the parameter file, read by the scorer",
+  "symbolic_batch_error": "InconclusiveDimensionOperation: Symbolic dimension comparison 'b' <= '4' is inconclusive.\nThis error arises for comparison operations with shapes that\nare non-constant, and the result of the operation cannot be represented as\na boolean value for all values of the symbolic dimensions involved.\n\nPlease see https://docs.jax.dev/en/la"
+ }
+}

@@ -1,0 +1,105 @@
+# op_verify.py logpsi-check (state.py + state.msgpack from the release set, 16 configurations, our own float64 log psi)
+{
+ "n": 16,
+ "max_abs_dlog_abs": 0.0,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "flax",
+ "isolation": "child process in its own user, mount, network and PID namespaces (unshare -rmnpf); the scorer's files read-only to it"
+}
+
+# op_verify.py score --seed 1 (default sampler), one H100
+[score] Hubbard/square_36_P_12_4: hop 0.75 + site exchange 0.25, 64 chains; budget 131072 samples; cap 4.0 h; seed 1
+[score] burn-in 256/256 sweeps per chain, 0.2 min
+[score] local-energy check (block 0): max |dE| 1.42e-14, pass True
+[score] 8192 samples, 7.8 min, E_total -42.661797, sigma_total 0.0051
+[score] 16384 samples, 14.2 min, E_total -42.653611, sigma_total 0.00338
+[score] 24576 samples, 20.4 min, E_total -42.652710, sigma_total 0.00291
+[score] 32768 samples, 26.6 min, E_total -42.653938, sigma_total 0.00206
+[score] 40960 samples, 32.8 min, E_total -42.653222, sigma_total 0.00199
+[score] 49152 samples, 39.1 min, E_total -42.652779, sigma_total 0.0019
+[score] 57344 samples, 45.3 min, E_total -42.652822, sigma_total 0.00192
+[score] 65536 samples, 51.5 min, E_total -42.652710, sigma_total 0.00142
+[score] 73728 samples, 57.8 min, E_total -42.651991, sigma_total 0.00143
+[score] 81920 samples, 64.0 min, E_total -42.652274, sigma_total 0.00143
+[score] 90112 samples, 70.3 min, E_total -42.652346, sigma_total 0.00138
+[score] 98304 samples, 76.5 min, E_total -42.651341, sigma_total 0.00138
+[score] 106496 samples, 82.8 min, E_total -42.651878, sigma_total 0.00139
+[score] 114688 samples, 89.0 min, E_total -42.651808, sigma_total 0.0014
+[score] 122880 samples, 95.2 min, E_total -42.651635, sigma_total 0.0014
+[score] 131072 samples, 101.5 min, E_total -42.651576, sigma_total 0.00101
+[score] E/site -1.18476601 +- 2.8e-05, status warn, qualified True, 131072 samples, 1.69 h
+
+# op_verify.py score --seed 2 --second, one H100
+[score] Hubbard/square_36_P_12_4: second sampler: hop (graph distance <= 2) 0.50 + site exchange 0.50, 128 chains; budget 131072 samples; cap 4.0 h; seed 2
+[score] burn-in 256/256 sweeps per chain, 0.2 min
+[score] local-energy check (block 0): max |dE| 0.00e+00, pass True
+[score] 16384 samples, 17.8 min, E_total -42.652174, sigma_total 0.00275
+[score] 32768 samples, 34.2 min, E_total -42.654035, sigma_total 0.00195
+[score] 49152 samples, 50.4 min, E_total -42.653374, sigma_total 0.00193
+[score] 65536 samples, 66.6 min, E_total -42.651729, sigma_total 0.00136
+[score] 81920 samples, 82.9 min, E_total -42.652305, sigma_total 0.00135
+[score] 98304 samples, 99.1 min, E_total -42.652268, sigma_total 0.00138
+[score] 114688 samples, 115.3 min, E_total -42.652765, sigma_total 0.00137
+[score] 131072 samples, 131.6 min, E_total -42.652384, sigma_total 0.000981
+[score] E/site -1.18478845 +- 2.7e-05, status warn, qualified True, 131072 samples, 2.19 h
+
+# op_verify.py combine (live instance file)
+{
+ "instance_id": "Hubbard/square_36_P_12_4",
+ "verifier": "op-verify 1 (qrec_verify v1.12)",
+ "measurements": [
+  {
+   "seed": 1,
+   "energy_per_site": -1.1847660123671833,
+   "sigma_per_site": 2.7943291248016728e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 6089.425193401,
+   "state_hash": "9437013a343bdf40",
+   "variant": "first",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  },
+  {
+   "seed": 2,
+   "energy_per_site": -1.1847884498848429,
+   "sigma_per_site": 2.724485105435237e-05,
+   "status": "warn",
+   "qualified": true,
+   "n_samples": 131072,
+   "wall_s": 7893.28272101,
+   "state_hash": "9437013a343bdf40",
+   "variant": "second",
+   "verifier": "op-verify 1 (qrec_verify v1.12)"
+  }
+ ],
+ "variants": [
+  "first",
+  "second"
+ ],
+ "second_sampler": true,
+ "agreement_sigmas": 0.5749224313916315,
+ "energy_per_site": -1.184777515041252,
+ "sigma_per_site": 1.95072675788715e-05,
+ "energy_total": -42.65199054148508,
+ "sigma_total": 0.000702261632839374,
+ "target": {
+  "energy_per_site": -1.1834,
+  "sigma_per_site": 9.999999999999999e-05,
+  "method": "VAFQMC",
+  "reference": "Levy, Morales & Zhang, Automatic Order Detection and Restoration Through Systematically Improvable Variational Wave Functions, Phys. Rev. Research 6, 013237 (2024), arXiv:2308.08594"
+ },
+ "gap": -0.00116403163871223,
+ "new_record": true,
+ "below_estimates": [
+  {
+   "energy_per_site": -1.18444,
+   "bound_type": "projected",
+   "method": "CP-AFQMC"
+  }
+ ],
+ "problems": [],
+ "verified": true,
+ "claim_ready": true
+}
