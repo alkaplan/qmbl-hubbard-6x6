@@ -1,0 +1,5 @@
+{"instance": "Hubbard/square_36_P_24_4", "instance_file_source": "quantum-many-body-leaderboard/quantum-many-body-leaderboard data/Hubbard/square_36_P_24_4.json (fetched 2026-12-16)",
+ "verifier_commit": "d5127395347b61d7900e420af5a0549d2fcf1c82", "code_pr": "https://github.com/alkaplan/qmbl-hubbard/pull/53", "code_commit": "28dd87c4f7c66ca2bab76c877cd2f492bf02d05f",
+ "base_state": "alkaplan/qmbl-hubbard-6x6 state/ (state_hash 9437013a343bdf40)",
+ "cmd": "python -u verifier/op_verify.py score --instance-file square_36_P_24_4.json --state phmirror/ph_state.py:build_model --params phmirror/state_ph.msgpack --seed SEED --chunk-size 64 --max-hours 4 --out out/score_SEED.json",
+ "sha256": {"phmirror/base_state.py": "b4ac1355d4d75459b160618fcbd1fd5ac5845608de270792c2b2867f217c792b", "phmirror/ph_state.py": "788365b3628e9658bba441383bbc61319928134b2ca6ecd70e0f5ea6ee3a6301", "phmirror/state_ph.msgpack": "8c7033413e6a0109d26813b01363a7114c8016be2c390bd00cd689118c65c6b6", "square_36_P_24_4.json": "462801dc9a53697bebfb56e74d31da1779b54779d8203eb7ae2f0d1f4a0f27e0", "verifier/op_verify.py": "388b66f79d6b25e596f4104886c67569605ea90056e7f2818ede343e091e515f"}}

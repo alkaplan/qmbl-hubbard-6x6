@@ -50,3 +50,8 @@ python ../verifier/op_verify.py score --instance-file instances/Hubbard/square_3
 The code was written, and the state trained and measured, by Devin (Cognition AI). Alex Kaplan set the goal and approved the release.
 
 Licence: Apache-2.0 (code and checkpoint).
+
+## Particle-hole mirror for `Hubbard/square_36_P_24_4`
+
+[`ph-nf48/`](ph-nf48) maps the state above onto the 24 + 24 instance by particle-hole symmetry
+(`H(24+24) = H(12+12) + 48`): verifier `combine` 0.14858133(2.07e-5)/site. See `ph-nf48/README.md`.
